@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jorge Takashi Iriyama — 60 Anos</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        body {
+            background: #f8f4eb;
+            color: #282722;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* =========================
+           CONVITE
+        ========================= */
+
+        .convite {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            min-height: 500px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            overflow: hidden;
+
+            background:
+                radial-gradient(
+                    ellipse at center,
+                    rgba(255,255,255,0.45) 0%,
+                    rgba(248,244,235,0) 65%
+                ),
+                #f8f4eb;
+        }
+
+        /* =========================
+           FUNDO JAPONÊS
+        ========================= */
+
+        .fundo-japones {
+            position: absolute;
+            left: 0;
+            bottom: 0;
+
+            width: 100%;
+            height: 48vh;
+
+            pointer-events: none;
+
+            opacity: 0.22;
+
+            background-image:
+                linear-gradient(
+                    to top,
+                    rgba(248,244,235,0.05) 0%,
+                    rgba(248,244,235,0.45) 35%,
+                    rgba(248,244,235,0.90) 82%,
+                    #f8f4eb 100%
+                ),
+                url("imagem-japonesa.jpg");
+
+            background-size: cover;
+            background-position: center bottom;
+            background-repeat: no-repeat;
+
+            mask-image: linear-gradient(
+                to top,
+                black 0%,
+                black 45%,
+                rgba(0,0,0,0.65) 65%,
+                transparent 100%
+            );
+
+            -webkit-mask-image: linear-gradient(
+                to top,
+                black 0%,
+                black 45%,
+                rgba(0,0,0,0.65) 65%,
+                transparent 100%
+            );
+        }
+
+        /* =========================
+           CONTEÚDO
+        ========================= */
+
+        .conteudo {
+            position: relative;
+            z-index: 5;
+
+            width: 90%;
+            max-width: 900px;
+
+            height: 90vh;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+        }
+
+        /* =========================
+           NOME
+        ========================= */
+
+        .nome {
+            font-family: 'Montserrat', sans-serif;
+
+            font-size: clamp(13px, 1.3vw, 18px);
+
+            font-weight: 400;
+
+            letter-spacing: 0.34em;
+
+            margin-right: -0.34em;
+
+            text-transform: uppercase;
+
+            color: #292824;
+
+            margin-bottom: 1.5vh;
+        }
+
+        /* =========================
+           60
+        ========================= */
+
+        .numero {
+            font-family: 'Cormorant Garamond', serif;
+
+            font-size: clamp(130px, 18vw, 230px);
+
+            line-height: 0.72;
+
+            font-weight: 500;
+
+            letter-spacing: -0.04em;
+
+            color: #b9974b;
+
+            text-shadow:
+                0 1px 1px rgba(255,255,255,0.6);
+
+            margin-bottom: 1.2vh;
+        }
+
+        /* =========================
+           ANOS
+        ========================= */
+
+        .anos {
+            font-family: 'Montserrat', sans-serif;
+
+            font-size: clamp(12px, 1.2vw, 17px);
+
+            font-weight: 400;
+
+            letter-spacing: 0.55em;
+
+            margin-right: -0.55em;
+
+            color: #292824;
+
+            text-transform: uppercase;
+
+            margin-bottom: 3vh;
+        }
+
+        /* =========================
+           FRASE
+        ========================= */
+
+        .frase {
+            font-family: 'Cormorant Garamond', serif;
+
+            font-size: clamp(20px, 2.2vw, 32px);
+
+            font-weight: 400;
+
+            letter-spacing: 0.03em;
+
+            color: #46423b;
+
+            margin-bottom: 4vh;
+        }
+
+        /* =========================
+           INFORMAÇÕES
+        ========================= */
+
+        .informacoes {
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            gap: 35px;
+
+            margin-bottom: 4vh;
+        }
+
+        .informacao {
+            display: flex;
+            flex-direction: column;
+
+            gap: 5px;
+        }
+
+        .rotulo {
+            font-size: 9px;
+
+            letter-spacing: 0.25em;
+
+            text-transform: uppercase;
+
+            color: #8c8578;
+        }
+
+        .valor {
+            font-size: 13px;
+
+            font-weight: 400;
+
+            letter-spacing: 0.05em;
+
+            color: #302e29;
+        }
+
+        /* =========================
+           BOTÃO
+        ========================= */
+
+        .botao {
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            min-width: 190px;
+
+            padding: 13px 28px;
+
+            border: 1px solid #b9974b;
+
+            background: rgba(255,255,255,0.18);
+
+            color: #51482f;
+
+            text-decoration: none;
+
+            font-size: 10px;
+
+            letter-spacing: 0.25em;
+
+            text-transform: uppercase;
+
+            transition: all 0.3s ease;
+        }
+
+        .botao:hover {
+            background: #b9974b;
+
+            color: white;
+
+            transform: translateY(-2px);
+        }
+
+        /* =========================
+           DECORAÇÃO
+        ========================= */
+
+        .linha-decorativa {
+            width: 45px;
+
+            height: 1px;
+
+            background: #b9974b;
+
+            opacity: 0.65;
+
+            margin-bottom: 2vh;
+        }
+
+        /* =========================
+           CELULAR
+        ========================= */
+
+        @media (max-width: 600px) {
+
+            .convite {
+                min-height: 100svh;
+                height: 100svh;
+            }
+
+            .conteudo {
+                height: 94svh;
+
+                width: 92%;
+
+                justify-content: center;
+            }
+
+            .nome {
+                font-size: 10px;
+
+                letter-spacing: 0.25em;
+
+                margin-right: -0.25em;
+
+                margin-bottom: 2vh;
+            }
+
+            .numero {
+                font-size: clamp(120px, 35vw, 170px);
+
+                margin-bottom: 1.5vh;
+            }
+
+            .anos {
+                font-size: 10px;
+
+                letter-spacing: 0.45em;
+
+                margin-right: -0.45em;
+
+                margin-bottom: 3vh;
+            }
+
+            .frase {
+                font-size: 22px;
+
+                margin-bottom: 4vh;
+            }
+
+            .informacoes {
+                gap: 18px;
+
+                margin-bottom: 4vh;
+            }
+
+            .rotulo {
+                font-size: 7px;
+            }
+
+            .valor {
+                font-size: 11px;
+            }
+
+            .botao {
+                min-width: 175px;
+
+                padding: 12px 20px;
+
+                font-size: 8px;
+            }
+
+            .fundo-japones {
+                height: 45svh;
+
+                opacity: 0.20;
+            }
+        }
+
+        /* =========================
+           TELAS MUITO BAIXAS
+        ========================= */
+
+        @media (max-height: 650px) {
+
+            .numero {
+                font-size: clamp(100px, 20vh, 150px);
+            }
+
+            .frase {
+                margin-bottom: 2vh;
+            }
+
+            .informacoes {
+                margin-bottom: 2vh;
+            }
+
+            .botao {
+                padding: 9px 22px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <main class="convite">
+
+        <!--
+            IMAGEM DO FUNDO
+
+            Depois vamos substituir "imagem-japonesa.jpg"
+            pela imagem que você escolher.
+        -->
+
+        <div class="fundo-japones"></div>
+
+
+        <section class="conteudo">
+
+            <div class="nome">
+                Jorge Takashi Iriyama
+            </div>
+
+
+            <div class="numero">
+                60
+            </div>
+
+
+            <div class="anos">
+                Anos
+            </div>
+
+
+            <div class="linha-decorativa"></div>
+
+
+            <div class="frase">
+                Uma grande celebração
+            </div>
+
+
+            <!--
+                INFORMAÇÕES DA FESTA
+
+                Vamos substituir pelos dados reais
+                quando você me passar.
+            -->
+
+            <div class="informacoes">
+
+                <div class="informacao">
+                    <span class="rotulo">Data</span>
+                    <span class="valor">00 de mês</span>
+                </div>
+
+                <div class="informacao">
+                    <span class="rotulo">Horário</span>
+                    <span class="valor">00h00</span>
+                </div>
+
+                <div class="informacao">
+                    <span class="rotulo">Local</span>
+                    <span class="valor">Nome do local</span>
+                </div>
+
+            </div>
+
+
+            <!--
+                BOTÃO DO GOOGLE FORMS
+
+                Substitua o endereço abaixo pelo link
+                do formulário de confirmação.
+            -->
+
+            <a
+                class="botao"
+                href="COLE-AQUI-O-LINK-DO-GOOGLE-FORMS"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Confirmar presença
+            </a>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
