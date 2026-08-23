@@ -5,20 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Takash Iryama | 60 Anos</title>
+    <title>Takashi Iriyama | 60 Anos</title>
 
-    <!-- Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
 
     <style>
-
-        /* =========================
-           CONFIGURAÇÕES GERAIS
-        ========================= */
 
         * {
             margin: 0;
@@ -54,22 +48,15 @@
             overflow: hidden;
 
             display: flex;
-            justify-content: center;
             align-items: center;
+            justify-content: center;
 
             background: #fbf5e8;
         }
 
 
         /* =========================
-           IMAGEM DE FUNDO
-           
-           Quando você colocar a imagem
-           no GitHub com o nome:
-
-           imagem-japonesa.jpg
-
-           ela aparecerá automaticamente.
+           FUNDO JAPONÊS
         ========================= */
 
         .fundo-japones {
@@ -86,8 +73,8 @@
                     to top,
                     rgba(251,245,232,0) 0%,
                     rgba(251,245,232,0.08) 25%,
-                    rgba(251,245,232,0.45) 70%,
-                    rgba(251,245,232,0.95) 100%
+                    rgba(251,245,232,0.50) 70%,
+                    rgba(251,245,232,0.98) 100%
                 ),
                 url("imagem-japonesa.jpg");
 
@@ -105,7 +92,7 @@
                 to top,
                 black 0%,
                 black 45%,
-                rgba(0,0,0,0.65) 70%,
+                rgba(0,0,0,0.60) 72%,
                 transparent 100%
             );
 
@@ -113,14 +100,14 @@
                 to top,
                 black 0%,
                 black 45%,
-                rgba(0,0,0,0.65) 70%,
+                rgba(0,0,0,0.60) 72%,
                 transparent 100%
             );
         }
 
 
         /* =========================
-           ÁREA DE CONTEÚDO
+           CONTEÚDO
         ========================= */
 
         .conteudo {
@@ -134,11 +121,8 @@
             height: 94svh;
 
             display: flex;
-
             flex-direction: column;
-
             align-items: center;
-
             justify-content: center;
 
             text-align: center;
@@ -151,23 +135,24 @@
 
         .nome {
 
-            font-family: 'Noto Serif JP', serif;
+            font-family: 'Montserrat', sans-serif;
 
-            font-size: clamp(18px, 1.8vw, 26px);
+            font-size: clamp(19px, 2vw, 29px);
 
-            font-weight: 500;
+            font-weight: 600;
 
-            letter-spacing: 0.18em;
+            letter-spacing: 0.15em;
 
             color: #282722;
 
-            margin-bottom: 1.5vh;
+            text-transform: uppercase;
 
+            margin-bottom: 1.7vh;
         }
 
 
         /* =========================
-           NÚMERO 60
+           60
         ========================= */
 
         .numero {
@@ -185,7 +170,6 @@
             color: #b89443;
 
             margin-bottom: 1.5vh;
-
         }
 
 
@@ -197,64 +181,63 @@
 
             font-family: 'Montserrat', sans-serif;
 
-            font-size: clamp(11px, 1vw, 15px);
+            font-size: clamp(12px, 1.1vw, 16px);
 
-            font-weight: 500;
+            font-weight: 600;
 
-            letter-spacing: 0.55em;
+            letter-spacing: 0.50em;
 
-            margin-right: -0.55em;
+            margin-right: -0.50em;
 
             text-transform: uppercase;
 
             color: #302e29;
 
-            margin-bottom: 2.5vh;
-
+            margin-bottom: 2.7vh;
         }
 
 
         /* =========================
-           FRASE DE DESTAQUE
+           FRASE PRINCIPAL
         ========================= */
 
         .frase {
 
             font-family: 'Noto Serif JP', serif;
 
-            font-size: clamp(18px, 1.7vw, 25px);
+            font-size: clamp(17px, 1.5vw, 23px);
 
             line-height: 1.35;
 
             font-weight: 400;
 
-            color: #403c35;
+            color: #454139;
 
-            max-width: 700px;
+            max-width: 650px;
 
-            margin-bottom: 1.2vh;
-
+            margin-bottom: 1.4vh;
         }
 
 
         /* =========================
-           CONVITE
+           VENHA COMEMORAR
         ========================= */
 
         .convite-texto {
 
             font-family: 'Montserrat', sans-serif;
 
-            font-size: clamp(9px, 0.85vw, 12px);
+            font-size: clamp(11px, 1vw, 14px);
 
-            font-weight: 400;
+            font-weight: 600;
 
-            letter-spacing: 0.14em;
+            letter-spacing: 0.13em;
 
-            color: #70695e;
+            text-transform: uppercase;
+
+            color: #514a40;
 
             margin-bottom: 2.5vh;
-
         }
 
 
@@ -270,10 +253,9 @@
 
             justify-content: center;
 
-            gap: clamp(25px, 4vw, 55px);
+            gap: clamp(24px, 4vw, 55px);
 
             margin-bottom: 2.5vh;
-
         }
 
 
@@ -286,22 +268,20 @@
             align-items: center;
 
             gap: 5px;
-
         }
 
 
         .rotulo {
 
-            font-size: 7px;
+            font-size: 8px;
 
-            font-weight: 500;
+            font-weight: 600;
 
             letter-spacing: 0.25em;
 
             text-transform: uppercase;
 
-            color: #9b907d;
-
+            color: #817767;
         }
 
 
@@ -309,12 +289,11 @@
 
             font-size: clamp(10px, 0.9vw, 13px);
 
-            font-weight: 400;
+            font-weight: 500;
 
-            letter-spacing: 0.03em;
+            letter-spacing: 0.02em;
 
             color: #302e29;
-
         }
 
 
@@ -327,7 +306,6 @@
             display: inline-flex;
 
             align-items: center;
-
             justify-content: center;
 
             min-width: 215px;
@@ -344,11 +322,11 @@
 
             font-family: 'Montserrat', sans-serif;
 
-            font-size: 9px;
+            font-size: 10px;
 
-            font-weight: 500;
+            font-weight: 600;
 
-            letter-spacing: 0.22em;
+            letter-spacing: 0.20em;
 
             text-transform: uppercase;
 
@@ -356,8 +334,7 @@
 
             margin-bottom: 1.7vh;
 
-            box-shadow: 0 4px 12px rgba(100, 40, 30, 0.10);
-
+            box-shadow: 0 4px 12px rgba(100, 40, 30, 0.12);
         }
 
 
@@ -366,8 +343,6 @@
             background: #8e241e;
 
             transform: translateY(-2px);
-
-            box-shadow: 0 7px 16px rgba(100, 40, 30, 0.18);
 
         }
 
@@ -380,20 +355,19 @@
 
             font-family: 'Montserrat', sans-serif;
 
-            font-size: clamp(9px, 0.9vw, 12px);
+            font-size: clamp(10px, 0.95vw, 13px);
 
             font-style: italic;
 
-            font-weight: 300;
+            font-weight: 500;
 
             line-height: 1.4;
 
-            color: #746d62;
+            color: #5d574e;
 
             max-width: 650px;
 
-            margin-bottom: 1.5vh;
-
+            margin-bottom: 1.4vh;
         }
 
 
@@ -411,8 +385,7 @@
 
             gap: 4px;
 
-            color: #665e52;
-
+            color: #554d42;
         }
 
 
@@ -420,9 +393,9 @@
 
             font-family: 'Montserrat', sans-serif;
 
-            font-size: clamp(8px, 0.8vw, 11px);
+            font-size: clamp(10px, 0.9vw, 13px);
 
-            font-weight: 400;
+            font-weight: 600;
 
             letter-spacing: 0.18em;
 
@@ -435,7 +408,7 @@
 
             font-size: clamp(13px, 1.1vw, 17px);
 
-            font-weight: 400;
+            font-weight: 500;
 
             letter-spacing: 0.12em;
 
@@ -459,9 +432,11 @@
 
             .nome {
 
-                font-size: 15px;
+                font-size: 19px;
 
-                letter-spacing: 0.13em;
+                font-weight: 600;
+
+                letter-spacing: 0.10em;
 
                 margin-bottom: 1.8vh;
 
@@ -472,31 +447,33 @@
 
                 font-size: clamp(125px, 35vw, 165px);
 
-                margin-bottom: 1.8vh;
+                margin-bottom: 1.7vh;
 
             }
 
 
             .anos {
 
-                font-size: 9px;
+                font-size: 10px;
 
-                letter-spacing: 0.45em;
+                font-weight: 600;
 
-                margin-right: -0.45em;
+                letter-spacing: 0.42em;
 
-                margin-bottom: 3vh;
+                margin-right: -0.42em;
+
+                margin-bottom: 2.8vh;
 
             }
 
 
             .frase {
 
-                font-size: 19px;
+                font-size: 18px;
 
-                line-height: 1.3;
+                line-height: 1.32;
 
-                max-width: 340px;
+                max-width: 335px;
 
                 margin-bottom: 1.5vh;
 
@@ -505,9 +482,11 @@
 
             .convite-texto {
 
-                font-size: 8px;
+                font-size: 10px;
 
-                letter-spacing: 0.10em;
+                font-weight: 600;
+
+                letter-spacing: 0.09em;
 
                 margin-bottom: 2.5vh;
 
@@ -516,7 +495,7 @@
 
             .informacoes {
 
-                gap: 15px;
+                gap: 14px;
 
                 width: 100%;
 
@@ -527,14 +506,18 @@
 
             .rotulo {
 
-                font-size: 6px;
+                font-size: 6.5px;
+
+                font-weight: 600;
 
             }
 
 
             .valor {
 
-                font-size: 9px;
+                font-size: 9.5px;
+
+                font-weight: 500;
 
             }
 
@@ -545,18 +528,22 @@
 
                 padding: 12px 20px;
 
-                font-size: 8px;
+                font-size: 9px;
 
-                letter-spacing: 0.18em;
+                font-weight: 600;
+
+                letter-spacing: 0.16em;
 
             }
 
 
             .presenca {
 
-                font-size: 9px;
+                font-size: 10px;
 
-                max-width: 320px;
+                font-weight: 500;
+
+                max-width: 325px;
 
                 line-height: 1.35;
 
@@ -565,7 +552,11 @@
 
             .arigato-portugues {
 
-                font-size: 8px;
+                font-size: 10px;
+
+                font-weight: 600;
+
+                letter-spacing: 0.15em;
 
             }
 
@@ -573,6 +564,8 @@
             .arigato-japones {
 
                 font-size: 13px;
+
+                font-weight: 500;
 
             }
 
@@ -587,7 +580,7 @@
 
 
         /* =========================
-           TELAS PEQUENAS
+           TELAS BAIXAS
         ========================= */
 
         @media (max-height: 680px) {
@@ -614,7 +607,7 @@
 
             .frase {
 
-                font-size: 18px;
+                font-size: 16px;
 
                 margin-bottom: 0.8vh;
 
@@ -662,11 +655,9 @@
         <!--
             IMAGEM DO CANVA
 
-            Depois coloque no GitHub:
+            Salvar no GitHub como:
 
             imagem-japonesa.jpg
-
-            na mesma pasta deste index.html.
         -->
 
         <div class="fundo-japones"></div>
@@ -676,7 +667,7 @@
 
 
             <div class="nome">
-                Takash Iryama
+                Takashi Iriyama
             </div>
 
 
@@ -746,17 +737,6 @@
             </div>
 
 
-            <!--
-                IMPORTANTE:
-
-                Quando tivermos o Google Forms,
-                substitua o texto abaixo pelo link.
-
-                Exemplo:
-
-                href="https://docs.google.com/forms/..."
-            -->
-
             <a
                 class="botao"
                 href="#"
@@ -768,17 +748,15 @@
 
 
             <div class="presenca">
-
                 Contamos com a sua presença para tornar este momento
                 ainda mais especial!
-
             </div>
 
 
             <div class="arigato">
 
                 <div class="arigato-portugues">
-                    Arigatô Gozaimasu
+                    ARIGATÔ GOZAIMASU
                 </div>
 
                 <div class="arigato-japones">
